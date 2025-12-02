@@ -1,6 +1,3 @@
-📄 Page 1: Home
-Slipstream SQL and LLM Chatbot Assistant
-
 This project is a conversational assistant that connects directly to SQL Server, reads meeting and workload data, and uses a Large Language Model (LLM) through Ollama to turn raw database rows into natural, friendly responses.
 
 The assistant can answer questions such as:
